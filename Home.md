@@ -10,3 +10,7 @@ The `Parameter`s of a node are part of the node, that's why they are not allocat
 A `Parameter` represents an input/output of a node. It has a `Type` and can check wether it is compatible with another Parameter or not.
 ## Type
 The `Type` objects are instantiated in the NodesProvider and are created only once. `Parameter`s hold a `std::shared_ptr` to its type. This way, we can dynamically create new types at run-time with description files or something.
+
+# Node creation
+Here is a sequence diagram of the node creation process from the time the user clicked on a node in the NodesTree.
+![Node creation sequence diagram](http://g.gravizo.com/source?https://raw.githubusercontent.com/WhiteMoll/OpenCVGraph/master/diagrams/NodeCreation.uml)
