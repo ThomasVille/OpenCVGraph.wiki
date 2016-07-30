@@ -13,5 +13,4 @@ The `Type` objects are instantiated in the NodesProvider and are created only on
 
 # Node creation
 Here is a sequence diagram of the node creation process from the time the user clicked on a node in the NodesTree.
-![Node creation sequence diagram](http://g.gravizo.com/source?https://raw.githubusercontent.com/WhiteMoll/OpenCVGraph/master/diagrams/NodeCreation.uml)
 ![](http://plantuml.com/plantuml/png/1S4n3iCm2030hpGVC7lM39tQRkrCRHGZOR0mAD_FtSPQ9HkbowD7pBK3E5xbvEZvpqLUJOCqIhK1lyv1BnE1poGzla_7sM7W2d9eZAVZMF2sHeSJ1fkM7783)
